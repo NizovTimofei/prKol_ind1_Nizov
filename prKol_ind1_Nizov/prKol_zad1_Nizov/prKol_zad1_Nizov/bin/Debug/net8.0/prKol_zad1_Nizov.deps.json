@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "prKol_zad1_Nizov/1.0.0": {
+        "runtime": {
+          "prKol_zad1_Nizov.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "prKol_zad1_Nizov/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

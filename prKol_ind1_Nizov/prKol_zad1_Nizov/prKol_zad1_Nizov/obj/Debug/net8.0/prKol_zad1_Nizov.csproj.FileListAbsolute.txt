@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\bin\Debug\net8.0\prKol_zad1_Nizov.exe
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\bin\Debug\net8.0\prKol_zad1_Nizov.deps.json
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\bin\Debug\net8.0\prKol_zad1_Nizov.runtimeconfig.json
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\bin\Debug\net8.0\prKol_zad1_Nizov.dll
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\bin\Debug\net8.0\prKol_zad1_Nizov.pdb
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\obj\Debug\net8.0\prKol_zad1_Nizov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\obj\Debug\net8.0\prKol_zad1_Nizov.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\obj\Debug\net8.0\prKol_zad1_Nizov.AssemblyInfo.cs
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\obj\Debug\net8.0\prKol_zad1_Nizov.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\obj\Debug\net8.0\prKol_zad1_Nizov.dll
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\obj\Debug\net8.0\refint\prKol_zad1_Nizov.dll
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\obj\Debug\net8.0\prKol_zad1_Nizov.pdb
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\obj\Debug\net8.0\prKol_zad1_Nizov.genruntimeconfig.cache
+C:\Users\User\Desktop\Шарага\основы алг\prKol_zad1_Nizov\prKol_zad1_Nizov\obj\Debug\net8.0\ref\prKol_zad1_Nizov.dll

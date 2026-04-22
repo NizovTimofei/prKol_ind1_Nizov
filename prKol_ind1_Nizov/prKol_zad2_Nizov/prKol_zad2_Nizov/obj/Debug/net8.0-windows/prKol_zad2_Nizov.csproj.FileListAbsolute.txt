@@ -1,0 +1,16 @@
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\bin\Debug\net8.0-windows\prKol_zad2_Nizov.exe
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\bin\Debug\net8.0-windows\prKol_zad2_Nizov.deps.json
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\bin\Debug\net8.0-windows\prKol_zad2_Nizov.runtimeconfig.json
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\bin\Debug\net8.0-windows\prKol_zad2_Nizov.dll
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\bin\Debug\net8.0-windows\prKol_zad2_Nizov.pdb
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\obj\Debug\net8.0-windows\prKol_zad2_Nizov.Form1.resources
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\obj\Debug\net8.0-windows\prKol_zad2_Nizov.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\obj\Debug\net8.0-windows\prKol_zad2_Nizov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\obj\Debug\net8.0-windows\prKol_zad2_Nizov.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\obj\Debug\net8.0-windows\prKol_zad2_Nizov.AssemblyInfo.cs
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\obj\Debug\net8.0-windows\prKol_zad2_Nizov.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\obj\Debug\net8.0-windows\prKol_zad2_Nizov.dll
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\obj\Debug\net8.0-windows\refint\prKol_zad2_Nizov.dll
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\obj\Debug\net8.0-windows\prKol_zad2_Nizov.pdb
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\obj\Debug\net8.0-windows\prKol_zad2_Nizov.genruntimeconfig.cache
+C:\Users\User\Desktop\Шарага\основы алг\prKol_ind1_Nizov\prKol_zad2_Nizov\prKol_zad2_Nizov\obj\Debug\net8.0-windows\ref\prKol_zad2_Nizov.dll
